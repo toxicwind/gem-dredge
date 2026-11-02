@@ -1,0 +1,29 @@
+{
+  "product": "gem-dredge",
+  "path": "/home/toxic/pens/barn/products/gem-dredge",
+  "files": 8,
+  "detected_at": "2026-10-30T06:10:47.449944Z",
+  "env_vars": {
+    "CDP": [
+      "src/index.ts"
+    ],
+    "GEM_CDP_URL": [
+      "src/index.ts"
+    ],
+    "GEM_PROBE_DELAY_MS": [
+      "src/index.ts"
+    ],
+    "cid": [
+      "src/index.ts"
+    ],
+    "doExport": [
+      "src/index.ts"
+    ],
+    "ids": [
+      "src/session.ts"
+    ],
+    "last": [
+      "src/index.ts"
+    ]
+  }
+}
