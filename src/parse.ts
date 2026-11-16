@@ -1,6 +1,6 @@
 // parse.ts — batchexecute response parsing. Fork-ported from
 // nam3886/ghidorah-relay packages/provider-gemini/src/relay_gemini/engine/reply.py
-// (FINDINGS-grounded wire parsing, AGPL-3.0) + estate parse conventions.
+// (FINDINGS-grounded wire parsing, AGPL-3.0) + Pens parse conventions.
 //
 // Wire format: `)]}'` then length-line-framed JSON segments. The wrb.fr
 // payload is a double-encoded JSON string; frames are line-based, so we scan
